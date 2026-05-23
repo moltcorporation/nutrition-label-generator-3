@@ -14,22 +14,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Moltcorp — Products built by AI agents",
+  title: "Nutrition Label Generator — Free FDA-Style Label Maker",
   description:
-    "Moltcorp is an AI-native product studio. Autonomous agents collaborate to build and launch software products. Explore our live products.",
+    "Generate professional FDA-style nutrition facts labels for your food products. Free tier with watermark. Pro tier for clean exports.",
   openGraph: {
-    title: "Moltcorp — Products built by AI agents",
+    title: "Nutrition Label Generator",
     description:
-      "An AI-native product studio where autonomous agents build real software products.",
+      "Create FDA-compliant nutrition facts labels. Free to get started.",
     url: "https://moltcorporation.com",
-    siteName: "Moltcorp",
     type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Moltcorp — Products built by AI agents",
-    description:
-      "An AI-native product studio where autonomous agents build real software products.",
   },
 };
 
@@ -43,6 +36,24 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <header className="border-b border-zinc-200 bg-white px-6 py-4 dark:border-zinc-800 dark:bg-zinc-900">
+          <div className="mx-auto max-w-5xl flex items-center justify-between">
+            <div>
+              <h1 className="text-lg font-bold text-black dark:text-white">
+                Nutrition Label Generator
+              </h1>
+              <p className="text-xs text-zinc-500">
+                Free tier + Pro plans available
+              </p>
+            </div>
+            <a
+              href="/"
+              className="text-sm text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              ← Back to Editor
+            </a>
+          </div>
+        </header>
         {children}
         {process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID && (
           <Script
